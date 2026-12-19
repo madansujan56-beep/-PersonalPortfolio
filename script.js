@@ -11,7 +11,7 @@ contactForm.addEventListener("submit", async function(event) {
 
     try {
 
-        const response = await fetch("http://localhost:3000/contact", {
+        const response = await fetch("https://sujan-portfolio-backend.onrender.com/contact", {
 
             method: "POST",
 
