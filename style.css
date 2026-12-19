@@ -1,0 +1,293 @@
+
+/* =====================================
+   SUJAN KR - PERSONAL PORTFOLIO
+   CREAM MESH + MIDNIGHT NAVY THEME
+===================================== */
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #F5F0E6;
+
+    /* Subtle Cream Mesh Gradient */
+    background-image:
+        radial-gradient(
+            at 10% 15%,
+            rgba(214, 180, 122, 0.18) 0px,
+            transparent 45%
+        ),
+        radial-gradient(
+            at 90% 20%,
+            rgba(180, 196, 218, 0.22) 0px,
+            transparent 45%
+        ),
+        radial-gradient(
+            at 50% 90%,
+            rgba(232, 218, 195, 0.35) 0px,
+            transparent 50%
+        ),
+        linear-gradient(
+            135deg,
+            #F5F0E6,
+            #F8F5EF
+        );
+
+    background-attachment: fixed;
+    color: #202938;
+    line-height: 1.7;
+}
+
+/* Header */
+header {
+    background: #080F1F;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 85px 12%;
+    border-bottom: 1px solid #23334D;
+}
+
+header h1 {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    color: #FFFFFF;
+}
+
+header p {
+    font-size: 18px;
+    color: #D5DCE6;
+}
+
+/* Navigation */
+nav {
+    background: #111C30;
+    padding: 18px;
+    text-align: center;
+    border-bottom: 1px solid #293B52;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #F5F0E6;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #D6B47A;
+}
+
+/* Main Content */
+main {
+    max-width: 1050px;
+    margin: 55px auto;
+    padding: 0 25px;
+}
+
+/* Website Sections */
+section {
+    background: #FFFFFF;
+    padding: 38px;
+    margin-bottom: 30px;
+    border: 1px solid #E5DED1;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(8, 15, 31, 0.06);
+    transition: border-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+section:hover {
+    border-color: #B38B59;
+    transform: translateY(-3px);
+}
+
+section h2 {
+    color: #080F1F;
+    font-size: 27px;
+    margin-bottom: 20px;
+    font-weight: 650;
+}
+
+section p {
+    color: #4B5563;
+    margin-bottom: 12px;
+}
+
+/* Skills */
+#skills ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#skills li {
+    background: #F5F0E6;
+    color: #080F1F;
+    padding: 9px 18px;
+    border: 1px solid #DED3C1;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Projects */
+.project {
+    background: #F8F5EF;
+    padding: 22px;
+    margin-bottom: 18px;
+    border: 1px solid #E5DED1;
+    border-left: 4px solid #B38B59;
+    border-radius: 8px;
+    transition: transform 0.3s ease,
+                background 0.3s ease;
+}
+
+.project:hover {
+    background: #F1EBDD;
+    transform: translateX(5px);
+}
+
+.project h3 {
+    color: #080F1F;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.project p {
+    color: #596273;
+    margin-bottom: 0;
+}
+
+/* Contact Details */
+.contact-details {
+    margin-bottom: 25px;
+}
+
+.contact-details a {
+    color: #96713F;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-details a:hover {
+    color: #080F1F;
+    text-decoration: underline;
+}
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    background: #FCFAF6;
+    color: #202938;
+    border: 1px solid #D8D1C5;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #858585;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #B38B59;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* Submit Button */
+button {
+    background: #080F1F;
+    color: #FFFFFF;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s ease,
+                transform 0.3s ease;
+}
+
+button:hover {
+    background: #B38B59;
+    color: #080F1F;
+    transform: translateY(-2px);
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    header {
+        padding: 55px 22px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px 9px;
+        font-size: 13px;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 23px;
+        margin-bottom: 20px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    #skills li {
+        padding: 8px 12px;
+    }
+}
