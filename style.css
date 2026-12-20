@@ -291,3 +291,38 @@ button:hover {
         padding: 8px 12px;
     }
 }
+
+
+/* Professional circular profile picture */
+.profile-picture {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 50%;
+    border: 3px solid #D6B47A;
+    display: block;
+}
+
+/* Position profile picture at top right */
+#home {
+    position: relative;
+}
+
+#home .profile-picture {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+}
+
+/* Keep Home text away from profile picture */
+#home p {
+    max-width: 75%;
+}
+
+/* Mobile screen adjustment */
+@media (max-width: 600px) {
+    #home p {
+        max-width: 100%;
+    }
+}
